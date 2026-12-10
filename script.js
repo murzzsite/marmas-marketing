@@ -44,7 +44,7 @@ const TG_LINK = 'https://t.me/maslov_brand';
       rows[i].classList.toggle('ok', ok);
       rows[i].lastElementChild.textContent = ok ? 'можно оценить' : 'нет цифр';
     });
-    verdict.textContent = !n ? 'Пока не отмечено ни одного канала. Начать стоит с того, чтобы считать заявки и продажи.'
+    if (verdict) verdict.textContent = !n ? 'Пока не отмечено ни одного канала. Начать стоит с того, чтобы считать заявки и продажи.'
       : n === chips.length ? 'Цифры есть везде. Следующий вопрос: что усиливать, а что отключать.'
       : 'Без цифр: ' + (chips.length - n) + ' из ' + chips.length + '. Эти каналы не отключаем вслепую, а начинаем по ним считать.';
   };
@@ -62,7 +62,7 @@ const TG_LINK = 'https://t.me/maslov_brand';
     if (!payload.name.trim() || !payload.contact.trim()) { msg.textContent = 'Укажите имя и телефон или Telegram.'; return; }
     if (!form.consent.checked) { msg.textContent = 'Отметьте согласие на обработку персональных данных.'; return; }
     payload.phone = payload.contact;
-    payload.comment = 'Источник: пробная страница MARMAS (marmas-marketing). Что нужно: ' + payload.service + (payload.comment ? '. ' + payload.comment : '') + '. Метки: ' + (TAGS || 'нет');
+    payload.comment = 'Источник: ' + (form.dataset.source || 'пробная страница MARMAS (marmas-marketing)') + '. Что нужно: ' + payload.service + (payload.comment ? '. ' + payload.comment : '') + '. Метки: ' + (TAGS || 'нет');
     delete payload.consent;
     const tgText = 'Заявка с сайта. Имя: ' + payload.name + '. Контакт: ' + payload.contact + '. ' + payload.comment;
     const tgLink = TG_LINK + '?text=' + encodeURIComponent(tgText);

@@ -34,6 +34,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .nav a:hover{text-decoration:underline}
 
 .hero{padding:clamp(24px,3.6vw,48px) 0 0}
+.hero--sub{padding-bottom:clamp(40px,5vw,72px)}
 .hero__grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero__who{font-weight:600;color:var(--orange-d);margin-bottom:18px;font-size:.98rem}
 .hero__sub{font-size:clamp(1.08rem,1.4vw,1.22rem);max-width:33em;margin:20px 0 26px;color:#33302c}
