@@ -1,0 +1,39 @@
+{
+  "siteName": "MARMAS",
+  "siteUrl": "https://murzzsite.github.io/marmas-marketing",
+  "lang": "ru",
+  "repo": "murzzsite/marmas-marketing",
+  "ref": "LPXPB7QX9E",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "О маркетинге общепита, розницы и услуг: каналы, цифры, повторные визиты",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Евгений Маслов",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Обсудить задачу",
+  "ctaText": "Пары предложений достаточно. Ответим и предложим подходящий формат.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#form",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/loyalty.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "6605ffab64aeff8a968ec423d9144c03",
+  "previewSecret": "4baa2462c28f8f35",
+  "theme": {
+    "accent": "var(--orange-d)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)",
+    "accent-soft": "color-mix(in srgb, var(--orange-d) 9%, #ffffff)",
+    "line": "var(--line)"
+  }
+}

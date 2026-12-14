@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/marmas-marketing",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "kak-ponyat-rabotaet-li-reklama",
+      "path": "articles/kak-ponyat-rabotaet-li-reklama.md",
+      "title": "Как понять, работает реклама или её пора отключить",
+      "description": "Бюджет уходит, а отдача непонятна. Какие цифры собирать по рекламе, соцсетям и подрядчикам и когда канал можно отключать.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/marmas-marketing/blog/preview/136789f7887e/kak-ponyat-rabotaet-li-reklama/"
+    },
+    {
+      "slug": "marketingovyy-plan-na-90-dney",
+      "path": "articles/marketingovyy-plan-na-90-dney.md",
+      "title": "Маркетинговый план на 90 дней для малого бизнеса: что в нём должно быть",
+      "description": "Что должно быть в плане маркетинга на три месяца для общепита, розницы и услуг: каналы, бюджет, подрядчики, цифры и порядок по месяцам.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/marmas-marketing/blog/preview/988a3f716978/marketingovyy-plan-na-90-dney/"
+    },
+    {
+      "slug": "programma-loyalnosti-dlya-kafe",
+      "path": "articles/programma-loyalnosti-dlya-kafe.md",
+      "title": "Программа лояльности для кафе и ресторана: с чего начать",
+      "description": "Как запустить или проверить программу лояльности в кафе и ресторане: цель, механика, данные о гостях, обучение команды и частые ошибки.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/marmas-marketing/blog/preview/80b93089a691/programma-loyalnosti-dlya-kafe/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
