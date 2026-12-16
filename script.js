@@ -7,7 +7,7 @@ const TG_LINK = 'https://t.me/maslov_brand';
   // метки рекламы: берём из адреса и держим, пока открыта вкладка
   const TAGS = (() => {
     const q = new URLSearchParams(location.search);
-    const found = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'yclid']
+    const found = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'yclid', 'from']
       .filter(k => q.get(k)).map(k => k + '=' + q.get(k).slice(0, 80)).join(', ');
     try {
       if (found) sessionStorage.setItem('tags', found);
