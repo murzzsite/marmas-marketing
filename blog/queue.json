@@ -1,6 +1,6 @@
 {
   "site": "https://start.marmas.ru",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [
     {
       "slug": "kak-ponyat-rabotaet-li-reklama",
@@ -17,16 +17,15 @@
       "description": "Что должно быть в плане маркетинга на три месяца для общепита, розницы и услуг: каналы, бюджет, подрядчики, цифры и порядок по месяцам.",
       "reading_time": "4 мин чтения",
       "preview_url": "https://start.marmas.ru/blog/preview/988a3f716978/marketingovyy-plan-na-90-dney/"
-    },
-    {
-      "slug": "programma-loyalnosti-dlya-kafe",
-      "path": "articles/programma-loyalnosti-dlya-kafe.md",
-      "title": "Программа лояльности для кафе и ресторана: с чего начать",
-      "description": "Как запустить или проверить программу лояльности в кафе и ресторане: цель, механика, данные о гостях, обучение команды и частые ошибки.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://start.marmas.ru/blog/preview/80b93089a691/programma-loyalnosti-dlya-kafe/"
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "programma-loyalnosti-dlya-kafe",
+      "title": "Программа лояльности для кафе и ресторана: с чего начать",
+      "url": "https://start.marmas.ru/blog/programma-loyalnosti-dlya-kafe/",
+      "date": "2026-12-28"
+    }
+  ]
 }
