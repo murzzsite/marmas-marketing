@@ -1,26 +1,21 @@
 {
   "site": "https://start.marmas.ru",
   "updated": "2026-12-28",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [],
+  "published": [
     {
       "slug": "kak-ponyat-rabotaet-li-reklama",
-      "path": "articles/kak-ponyat-rabotaet-li-reklama.md",
       "title": "Как понять, работает реклама или её пора отключить",
-      "description": "Бюджет уходит, а отдача непонятна. Какие цифры собирать по рекламе, соцсетям и подрядчикам и когда канал можно отключать.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://start.marmas.ru/blog/preview/136789f7887e/kak-ponyat-rabotaet-li-reklama/"
+      "url": "https://start.marmas.ru/blog/kak-ponyat-rabotaet-li-reklama/",
+      "date": "2026-12-28"
     },
     {
       "slug": "marketingovyy-plan-na-90-dney",
-      "path": "articles/marketingovyy-plan-na-90-dney.md",
       "title": "Маркетинговый план на 90 дней для малого бизнеса: что в нём должно быть",
-      "description": "Что должно быть в плане маркетинга на три месяца для общепита, розницы и услуг: каналы, бюджет, подрядчики, цифры и порядок по месяцам.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://start.marmas.ru/blog/preview/988a3f716978/marketingovyy-plan-na-90-dney/"
-    }
-  ],
-  "scheduled": [],
-  "published": [
+      "url": "https://start.marmas.ru/blog/marketingovyy-plan-na-90-dney/",
+      "date": "2026-12-28"
+    },
     {
       "slug": "programma-loyalnosti-dlya-kafe",
       "title": "Программа лояльности для кафе и ресторана: с чего начать",
