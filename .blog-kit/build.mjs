@@ -276,7 +276,12 @@ function prepare(a) {
 published.forEach(prepare);
 
 function renderArticle(a, { preview = false } = {}) {
-  const { html, toc } = prepare(a);
+  const { html: sourceHtml, toc } = prepare(a);
+  let html = sourceHtml;
+  if (!preview && a.slug === "propushchennye-obrashcheniya-pered-zapisyu") {
+    const heading = "<h2 id=\"soberite-obrascheniya-za-odin-period\">";
+    html = html.replace(heading, () => "<p><a download href=\"/paket/instrumenty/marmas-obrashcheniya.xlsx\"><strong>Скачать таблицу для разбора обращений (Excel)</strong></a></p>\n<p>Возьмите обращения за одну неделю. Запишите по каждому каналу, сколько человек получили ответ, записались и сделали заказ. Таблица покажет, где потерялись обращения. Одного человека учитывайте один раз, по первому каналу связи.</p>\n" + heading);
+  }
   const rt = a.fm.reading_time;
   const url = `${SITE}/blog/${a.slug}/`;
   const h1 = a.fm.h1 || a.fm.title;
